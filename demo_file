@@ -1,0 +1,17 @@
+pipeline {
+    agent any
+
+    stages {
+        stage('Clone Repository') {
+            steps {
+                git 'https://github.com/kaviyarasan132006/Demo_pipeline.git'
+            }
+        }
+
+        stage('Build') {
+            steps {
+                echo 'Building project'
+            }
+        }
+    }
+}
